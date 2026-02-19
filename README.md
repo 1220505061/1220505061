@@ -1,5 +1,5 @@
-## Hi there 👋
-# Merhaba, Ben [Adın/Soyadın] 👋
+
+# Merhaba, Ben Fatih 👋
 
 **Yazılım Mühendisi**
 
