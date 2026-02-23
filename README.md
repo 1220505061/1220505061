@@ -1,7 +1,7 @@
 
 # Merhaba, Ben Fatih 👋
 
-**Yazılım Mühendisi**
+
 
 Şu anda 4. sınıf Yazılım Mühendisliği öğrencisiyim. Modern web mimarileri, veri tabanı yönetimi ve yazılım test metodolojileri üzerine yoğunlaşıyorum. Kod yazmanın ötesinde, sistemlerin mimarisini kurmayı (Agentic yaklaşımlar) ve temiz kod (clean code) prensiplerini uygulamayı seviyorum. 
 
